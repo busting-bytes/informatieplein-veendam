@@ -180,7 +180,7 @@ const participants = [
                 "frequency": "except"
             }
         ],
-        "calendar_summary": "Vanaf 11 november 2026 de oneven weken op woensdag van 10:00 tot 12:00 uur."
+        "calendar_summary": "Op oneven weken op woensdag van 10:00 tot 12:00 uur."
     },
     {
         "name": "Buurtgezinnen",
@@ -188,7 +188,7 @@ const participants = [
             "filename": "logo_loketbuurtgezinnen.png",
             "alt": "Buurtgezinnen"
         },
-        "description": "Inloopmoment van Buurtgezinnen. Heb je steun nodig of kun je het geven? (niet in schoolvakanties).",
+        "description": "Inloopmoment van Buurtgezinnen. Heb je steun nodig of kun je het geven?",
         "calendar": [
             {
                 "day": "wednesday",
@@ -205,8 +205,6 @@ const participants = [
             "filename": "logo_gemeenteveendam.png",
             "alt": "Vroegsignalering!"
         },
-        // "description": "Heeft u moeite met het betalen van rekeningen of maakt u zich zorgen over uw geldzaken? Kom dan gratis en zonder afspraak langs bij het spreekuur van Vroegsignalering. Wij luisteren, denken mee en helpen u bij het vinden van een oplossing die bij u past.",
-        // "calendar": [
         "description": "Heeft u moeite met het betalen van rekeningen of maakt u zich zorgen over uw geldzaken? Kom dan gratis en zonder afspraak langs bij het spreekuur van Vroegsignalering. Wij luisteren, denken mee en helpen u bij het vinden van een oplossing die bij u past.",
         "calendar": [
             {
@@ -258,56 +256,6 @@ const participants = [
         ],
         "calendar_summary": "Iedere eerste en derde maandag van de maand van 14:00 tot 16:00 uur."
     },
-    // {
-    //     "name": "Schuldhulpmaatje",
-    //     "logo": {
-    //         "filename": "logo_schuldhm.png",
-    //         "alt": "SchuldHulpMaatje"
-    //     },
-    //     "description": "Schuldhulpmaatje pakt samen met jou je geldproblemen aan. Gratis en zonder oordeel.",
-    //     "calendar": [
-    //         {
-    //             "day": "thursday",
-    //             "start": "17:30",
-    //             "end": "19:00",
-    //             "frequency": "odd_weeks"
-    //         },
-    //         {
-    //             "day": "29-01-2026",
-    //             "frequency": "except"
-    //         },
-    //         {
-    //             "day": "26-02-2026",
-    //             "frequency": "except"
-    //         },
-    //         {
-    //             "day": "26-03-2026",
-    //             "frequency": "except"
-    //         },
-    //         {
-    //             "day": "23-04-2026",
-    //             "frequency": "except"
-    //         }
-    //     ],
-    //     "calendar_summary": "Vanaf 15 januari 2026 iedere tweede donderdag van de maand van 17:30 tot 19:00 uur."
-    // },
-    // {
-    //     "name": "FNV loopbaancoaching",
-    //     "logo": {
-    //         "filename": "logo_fnv.png",
-    //         "alt": "FNV"
-    //     },
-    //     "description": "Heb je een vraag over je loopbaan of wil je met een coach praten over je werk? Kom naar de loopbaanadviseurs in de bibliotheek.",
-    //     "calendar": [
-    //         {
-    //             "day": "thursday",
-    //             "start": "17:30",
-    //             "end": "19:30",
-    //             "frequency": "odd_weeks"
-    //         }
-    //     ],
-    //     "calendar_summary": "Oneven weken op donderdag van 17:30 tot 19:30 uur ."
-    // },
     {
         "name": "VKB: Hulp bij geldzaken",
         "logo": {
@@ -365,7 +313,88 @@ const participants = [
             }
         ],
         "calendar_summary": "Iedere eerste en derde maandag van de maand van 14:00 tot 16:00 uur en tweede en vierde woensdag van de maand van 10:00 tot 12:00 uur."
+    },
+    {
+        "name": "Spreekuur Bureau voor Verduurzamen",
+        "logo": {
+            "filename": "Logo_bureau_verduurzamen.png",
+            "alt": "Bureau voor Verduurzamen"
+        },
+        "description": "U kunt zonder afspraak binnenlopen voor gratis en onafhankelijke ondersteuning voor de isolatiesubsidie Nij Begun. Voor hulp bij het maken van een isolatieplan, inzicht in de kosten en het aanvragen van subsidie.",
+        "calendar": [
+            {
+                "day": "06-01-2027",
+                "start": "10:00",
+                "end": "12:00",
+                "frequency": "once"
+           },
+            {
+                "day": "11-01-2027",
+                "start": "13:00",
+                "end": "16:00",
+                "frequency": "once"
+           },
+            {
+                "day": "20-01-2027",
+                "start": "10:00",
+                "end": "12:00",
+                "frequency": "once"
+           },
+            {
+                "day": "25-01-2027",
+                "start": "13:00",
+                "end": "16:00",
+                "frequency": "once"
+           },
+            {
+                "day": "03-02-2027",
+                "start": "10:00",
+                "end": "12:00",
+                "frequency": "once"
+           },
+            {
+                "day": "08-02-2027",
+                "start": "13:00",
+                "end": "16:00",
+                "frequency": "once"
+           }
+        ],
+        "calendar_summary": "Bureau voor verduurzamen is aanwezig van 10.00 - 12.00 uur op woensdag 6 januari, 20 januari en 3 februari en van 13.00 - 16.00 uur op maandag 11 januari, 25 januari en 8 februari."
     }
+];
+    // {
+    //     "name": "Veendam Beweegt",
+    //     "logo": {
+    //         "filename": "logo_veendambeweegt.png",
+    //         "alt": "Veendam Beweegt"
+    //     },
+    //     "description": "Veendam Beweegt stimuleert een actieve en gezonde levensstijl voor alle inwoners van Veendam. Wij bieden diverse beweegactiviteiten, ondersteunen verenigingen en sportaccommodaties en organiseren evenementen.",
+    //     "calendar": [
+    //         {
+    //             "day": "wednesday",
+    //             "start": "10:00",
+    //             "end": "12:00",
+    //             "frequency": "odd_weeks"
+    //        }
+    //     ],
+    //     "calendar_summary": "Oneven weken op woensdag van 10:00 tot 12:00 uur."
+    // },
+    // {
+    //     "name": "Workshop Tikkies betalen en maken",
+    //     "logo": {
+    //         "filename": "logo_bibliotheekveendam.png",
+    //         "alt": "Bibliotheek Veendam"
+    //     },
+    //     "description": "Wat is een Tikkie? Hoe betaal je die? Hoe kun je met een QR code betalen zoals bij een collecte? Hoe kun je zelf een Tikkie maken? Je leert er in deze workshop alles over.",
+    //     "calendar": [
+    //         {
+    //             "day": "22-01-2026",
+    //             "start": "14:00",
+    //             "end": "16:00",
+    //             "frequency": "once"
+    //        }
+    //     ],
+    //     "calendar_summary": "Op donderdag 22 januari van 14:00 tot 16:00 uur."
     // {
     //     "name": "Stichting Leergeld",
     //     "logo": {
@@ -419,69 +448,55 @@ const participants = [
     //     "calendar_summary": "Iedere maandag van 14:00 tot 16:00 uur van september t/m juni."
     // },
     // {
-    //     "name": "ImpulsLoket Nationaal Programma Groningen",        GESTOPT
+    //     "name": "Schuldhulpmaatje",
     //     "logo": {
-    //         "filename": "Logo_Impulsloket.png",
-    //         "alt": "Nationaal programma Groningen"
+    //         "filename": "logo_schuldhm.png",
+    //         "alt": "SchuldHulpMaatje"
     //     },
-    //     "description": "Subsidie voor stichting, vereniging, coöperatie zonder winstoogmerk. Heb je een plan dat de leefbaarheid in jouw omgeving verbetert?",
+    //     "description": "Schuldhulpmaatje pakt samen met jou je geldproblemen aan. Gratis en zonder oordeel.",
     //     "calendar": [
     //         {
-    //             "day": "08-10-2025",
-    //             "start": "10:00",
-    //             "end": "12:00",
-    //             "frequency": "once"
-    //        },
+    //             "day": "thursday",
+    //             "start": "17:30",
+    //             "end": "19:00",
+    //             "frequency": "odd_weeks"
+    //         },
     //         {
-    //             "day": "05-11-2025",
-    //             "start": "10:00",
-    //             "end": "12:00",
-    //             "frequency": "once"
-    //        },
+    //             "day": "29-01-2026",
+    //             "frequency": "except"
+    //         },
     //         {
-    //             "day": "03-12-2025",
-    //             "start": "10:00",
-    //             "end": "12:00",
-    //             "frequency": "once"
-    //        }
+    //             "day": "26-02-2026",
+    //             "frequency": "except"
+    //         },
+    //         {
+    //             "day": "26-03-2026",
+    //             "frequency": "except"
+    //         },
+    //         {
+    //             "day": "23-04-2026",
+    //             "frequency": "except"
+    //         }
     //     ],
-    //     "calendar_summary": "Op 5 november en 3 december van 10:00 tot 12:00 uur."
+    //     "calendar_summary": "Vanaf 15 januari 2026 iedere tweede donderdag van de maand van 17:30 tot 19:00 uur."
     // },
     // {
-    //     "name": "Veendam Beweegt",
+    //     "name": "FNV loopbaancoaching",
     //     "logo": {
-    //         "filename": "logo_veendambeweegt.png",
-    //         "alt": "Veendam Beweegt"
+    //         "filename": "logo_fnv.png",
+    //         "alt": "FNV"
     //     },
-    //     "description": "Veendam Beweegt stimuleert een actieve en gezonde levensstijl voor alle inwoners van Veendam. Wij bieden diverse beweegactiviteiten, ondersteunen verenigingen en sportaccommodaties en organiseren evenementen.",
+    //     "description": "Heb je een vraag over je loopbaan of wil je met een coach praten over je werk? Kom naar de loopbaanadviseurs in de bibliotheek.",
     //     "calendar": [
     //         {
-    //             "day": "wednesday",
-    //             "start": "10:00",
-    //             "end": "12:00",
+    //             "day": "thursday",
+    //             "start": "17:30",
+    //             "end": "19:30",
     //             "frequency": "odd_weeks"
-    //        }
+    //         }
     //     ],
-    //     "calendar_summary": "Oneven weken op woensdag van 10:00 tot 12:00 uur."
-    // // },
-    // {
-    //     "name": "Workshop Tikkies betalen en maken",
-    //     "logo": {
-    //         "filename": "logo_bibliotheekveendam.png",
-    //         "alt": "Bibliotheek Veendam"
-    //     },
-    //     "description": "Wat is een Tikkie? Hoe betaal je die? Hoe kun je met een QR code betalen zoals bij een collecte? Hoe kun je zelf een Tikkie maken? Je leert er in deze workshop alles over.",
-    //     "calendar": [
-    //         {
-    //             "day": "22-01-2026",
-    //             "start": "14:00",
-    //             "end": "16:00",
-    //             "frequency": "once"
-    //        }
-    //     ],
-    //     "calendar_summary": "Op donderdag 22 januari van 14:00 tot 16:00 uur."
+    //     "calendar_summary": "Oneven weken op donderdag van 17:30 tot 19:30 uur ."
     // }
-];
 const highlightableParticipants = participants.filter(
     participant => undefined !== participant.calendar.find(calendar => {
         return calendar.frequency !== "except" && (
