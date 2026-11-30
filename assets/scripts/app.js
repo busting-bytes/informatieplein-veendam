@@ -211,10 +211,10 @@ const participants = [
                 "day": "wednesday",
                 "start": "10:00",
                 "end": "12:00",
-                "frequency": "odd_weeks"
+                "frequency": "weekly"
             }
         ],
-        "calendar_summary": "Vanaf 14 januari 2026 de oneven weken op woensdag van 10:00 tot 12:00 uur."
+        "calendar_summary": "Wekelijks op woensdag van 10:00 tot 12:00 uur."
     },
     {
         "name": "Taalhuis spreekuur",
@@ -245,7 +245,7 @@ const participants = [
                 "day": "monday",
                 "start": "14:00",
                 "end": "16:00",
-                "frequency": "weekly"
+                "frequency": "first_of_month"
             },
            {
                 "day": "monday",
