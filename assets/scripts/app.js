@@ -49,7 +49,7 @@ const participants = [
                 "day": "wednesday",
                 "start": "10:00",
                 "end": "12:00",
-                "frequency": "weekly"
+                "frequency": "even_weeks"
             // },
             // {
             //     "day": "thursday",
@@ -58,7 +58,7 @@ const participants = [
             //     "frequency": "odd_weeks"
             }
         ],
-        "calendar_summary": "Iedere maandag van 14:00 tot 16:00 uur en iedere woensdag van 10:00 tot 12:00 uur."
+        "calendar_summary": "Iedere maandag van 14:00 tot 16:00 uur en woensdag in de even weken van 10:00 tot 12:00 uur."
     },
      {
         "name": "Hulp digitale zaken",
@@ -78,10 +78,10 @@ const participants = [
                 "day": "wednesday",
                 "start": "10:00",
                 "end": "12:00",
-                "frequency": "weekly"
+                "frequency": "even_weeks"
             }
         ],
-        "calendar_summary": "Iedere woensdag van 10:00 tot 12:00 uur."
+        "calendar_summary": "De even weken op woensdag van 10:00 tot 12:00 uur."
     },
    {
         "name": "Web in de wijk",
@@ -118,10 +118,10 @@ const participants = [
                 "day": "wednesday",
                 "start": "10:00",
                 "end": "12:00",
-                "frequency": "weekly"
+                "frequency": "even_weeks"
             }
         ],
-        "calendar_summary": "Iedere maandag van 14:00 tot 16:00 uur, iedere woensdag van 10:00 tot 12:00 uur."
+        "calendar_summary": "Iedere maandag van 14:00 tot 16:00 uur en woensdag in de even weken van 10:00 tot 12:00 uur."
         },
     {
         "name": "Geheugenproblematiek",
@@ -180,7 +180,7 @@ const participants = [
                 "frequency": "except"
             }
         ],
-        "calendar_summary": "Op oneven weken op woensdag van 10:00 tot 12:00 uur."
+        "calendar_summary": "In de even weken op woensdag van 10:00 tot 12:00 uur, behalve tijdens schoolvakanties."
     },
     {
         "name": "Buurtgezinnen",
